@@ -1,12 +1,12 @@
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
-    id("dev.flutter.flutter-plugin-loader")
+    id("dev.flutter.flutter-gradle-plugin")
 }
 
 android {
     namespace = "com.robotsampah.controller"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = maxOf(flutter.compileSdkVersion, 37)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
